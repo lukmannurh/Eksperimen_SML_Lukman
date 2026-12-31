@@ -68,7 +68,9 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 
 # 2. ATUR AUTENTIKASI SECARA HEADLESS (Bypass dagshub.init)
 # Tempel token DagsHub kamu di bawah ini
-DAGSHUB_TOKEN = "618385ed8cabd61fa55393eeb632a3021b166ff4"
+DAGSHUB_TOKEN = os.environ.get("DAGSHUB_TOKEN", "")
+if not DAGSHUB_TOKEN:
+    raise SystemExit("Set DAGSHUB_TOKEN in the environment first")
 
 os.environ["MLFLOW_TRACKING_USERNAME"] = "lukmannurh"
 os.environ["MLFLOW_TRACKING_PASSWORD"] = DAGSHUB_TOKEN
