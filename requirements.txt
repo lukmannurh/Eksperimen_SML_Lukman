@@ -1,6 +1,6 @@
-mlflow==3.14.0
-dagshub==0.7.0
-scikit-learn==1.6.1
+mlflow==3.19.0
+dagshub==0.7.3
+scikit-learn==1.10.0
 pandas==2.2.2
-numpy==2.0.2
-skops==0.14.0
+numpy==2.5.5
+skops==0.16.0
